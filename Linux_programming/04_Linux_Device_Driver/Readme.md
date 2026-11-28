@@ -96,7 +96,7 @@
 6.2. Blocking I/O  
 6.3. Asynchronous notification
 
-- Write a program display Kernel Masters logo using ioctl(), mmap() system calls
+- Write a program display logo using ioctl(), mmap() system calls
 - Write a program to read Keyboard and mouse data.
 
 ## 7: Communicating with Hardware

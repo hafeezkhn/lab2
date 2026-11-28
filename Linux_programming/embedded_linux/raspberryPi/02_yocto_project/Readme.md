@@ -1,3 +1,8 @@
+# yocto based on BBB
+- Setting up host Env
+  
+  ```
+
 ---
 
 ## Part 1: Introduction
@@ -61,7 +66,6 @@
   * 3.5.1. Overall Architecture
   * 3.5.2. Checksums (Signatures)
 
-*(Note: Includes detailed agenda for Yocto with Beaglebone Black)*
 
 ---
 
@@ -102,6 +106,4 @@
 * **3.10. runqemu Command-Line Options**
 
 ### 4: Lab Sessions
-1. Yocto Building image on x86
-2. Yocto Building image on BeagleBone Black [BBB]
-3. Yocto Building image on Kernel Masters Beaglebone black expansion Board
+1. Yocto Building image 
