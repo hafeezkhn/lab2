@@ -28,13 +28,13 @@
   <a href="https://github.com/hafeezkhn/lab2/tree/master/Linux_programming/03_Kernel_Internals" target="_blank">
     <img src="https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=white" alt="Linux" />
   </a>
-  <a href="https://github.com/hafeezkhn/lab2/tree/master/Linux_programming/embedded_linux/raspberryPi" target="_blank">
+  <a href="https://github.com/hafeezkhn/Embedded_Linux/raspberryPi" target="_blank">
     <img src="https://img.shields.io/badge/Raspberry%20Pi-A22846?style=for-the-badge&logo=raspberrypi&logoColor=white" alt="Raspberry Pi" />
   </a>
   <a href="https://github.com/hafeezkhn/ucontroller" target="_blank">
     <img src="https://img.shields.io/badge/Microcontrollers-4B0082?style=for-the-badge" alt="Microcontrollers" />
   </a>
-  <a href="https://github.com/hafeezkhn/lab2/blob/master/Linux_programming/embedded_linux/raspberryPi/Readme_aarch.md" target="_blank">
+  <a href="https://github.com/hafeezkhn/Embedded_Linux/raspberryPi/Readme_aarch.md" target="_blank">
     <img src="https://img.shields.io/badge/Processor_HPC-FF4500?style=for-the-badge&logo=arm&logoColor=white" alt="Processor HPC" />
   </a>
   <a href="https://github.com/hafeezkhn/lab2/tree/master/practice2/swarch" target="_blank">
